@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#070c12" />
+    <meta name="description" content="A dark topographic wallpaper that ripples softly with audio and parts around the cursor." />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' fill='none' stroke='%2388b4b8' stroke-width='2'%3E%3Crect width='32' height='32' rx='7' fill='%23070c12' stroke='none'/%3E%3Cellipse cx='16' cy='16' rx='11' ry='8'/%3E%3Cellipse cx='17' cy='15' rx='5' ry='3.5'/%3E%3C/svg%3E" />
+    <title>Calm Signal Field</title>
+    <style>
+      html,
+      body {
+        margin: 0;
+        height: 100%;
+        overflow: hidden;
+        /* Also what remains visible if WebGL2 is unavailable. */
+        background: radial-gradient(120vmax 90vmax at 40% 35%, #0f1c26, #070c12 70%);
+      }
+
+      canvas {
+        position: fixed;
+        inset: 0;
+        display: block;
+        width: 100vw;
+        height: 100vh;
+      }
+    </style>
+  </head>
+  <body>
+    <canvas id="field" aria-hidden="true"></canvas>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

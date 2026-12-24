@@ -1,0 +1,37 @@
+{
+  "palette": {
+    "type": "dropdown",
+    "text": "Color palette",
+    "value": 0,
+    "items": ["Tidewater", "Ember", "Moss", "Dusk", "Graphite"]
+  },
+  "waveSpeed": {
+    "type": "slider",
+    "text": "Wave speed",
+    "min": 0,
+    "max": 100,
+    "step": 1,
+    "value": 40
+  },
+  "audioReactivity": {
+    "type": "slider",
+    "text": "Audio reactivity",
+    "min": 0,
+    "max": 100,
+    "step": 1,
+    "value": 50
+  },
+  "cursorInteraction": {
+    "type": "checkbox",
+    "text": "Part around the cursor",
+    "value": true
+  },
+  "density": {
+    "type": "slider",
+    "text": "Line and grid density",
+    "min": 0,
+    "max": 100,
+    "step": 1,
+    "value": 45
+  }
+}
